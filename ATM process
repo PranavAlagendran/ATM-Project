@@ -1,0 +1,23 @@
+balance=30000
+PIN=int(input("ENTER PIN"))
+if(PIN==2328):
+    print("WELCOME TO ATM")
+    print("WELCOME TO ATM")
+    print("1:BALANCE")
+    print("2:CREDIT")
+    print("3:DEBIT")
+    choice=int(input("ENTER YOUR CHOICE"))
+    if(choice==1):
+        print("YOUR ACCOUNT BALANCE is:",balance)
+    elif(choice==2):
+        credit=int(input("CREDIT AMOUNT"))
+        print("YOUR ACCOUNT BALANCE IS:",balance+credit)
+    elif(choice==3):
+        debit=int(input("DEBIT AMOUNT"))
+        if(debit>=500):
+            print("YOUR DEBIT AMOUNT:", balance - debit)
+    else:
+            print("YOUR ACCOUNT LIMIT IS 500 SO ITS NOT AVAILABLE FOR DEBIT")
+
+else:
+    print("invalid pin")
